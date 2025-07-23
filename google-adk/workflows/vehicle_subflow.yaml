@@ -1,0 +1,8 @@
+name: vehicle_subflow
+steps:
+  - name: damage_assessment
+    tool: VideoIntelligence.labelExtract
+  - name: claim_evaluation
+    tool: sendToClaimAPI
+  - name: notification
+    tool: notifyFCM

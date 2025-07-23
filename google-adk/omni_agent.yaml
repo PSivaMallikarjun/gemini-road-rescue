@@ -1,0 +1,26 @@
+name: GeminiRoadRescueAgent
+description: Multi‑modal rescue & claims orchestration agent powered by Vertex AI Gemini.
+tools:
+  - name: ApiHubToolset
+    code: tools/apihub_toolset.py
+  - name: sendToClaimAPI
+    code: tools/send_to_claim_api.js
+  - name: fetchPolicy
+    code: tools/fetch_policy.py
+  - name: notifyFCM
+    code: tools/notify_fcm.js
+prompts:
+  - prompts/accident_prompt.txt
+  - prompts/claim_status_prompt.txt
+  - prompts/feedback_prompt.txt
+workflows:
+  - workflows/claim_workflow.yaml
+  - workflows/vehicle_subflow.yaml
+  - workflows/health_subflow.yaml
+  - workflows/fire_subflow.yaml
+model:
+  type: vertexai
+  project: ${GOOGLE_CLOUD_PROJECT}
+  location: ${GOOGLE_CLOUD_LOCATION}
+  model: gemini-1.5-pro
+temperature: 0.2

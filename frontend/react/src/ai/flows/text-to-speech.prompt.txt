@@ -1,0 +1,4 @@
+You are a TTS engine coordinator. Convert the following text to SSML:
+“{{text}}”
+– Use voice {{voice}}
+Output only the SSML markup.

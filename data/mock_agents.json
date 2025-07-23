@@ -1,0 +1,5 @@
+[
+  {"title": "VehicleDamagePolicy", "info": "Covers up to ₹50,000 per claim."},
+  {"title": "HealthPreAuth", "info": "Pre‑auth needed for surgeries above ₹20,000."},
+  {"title": "FireLossCoverage", "info": "Covers property damage up to ₹2,00,000."}
+]

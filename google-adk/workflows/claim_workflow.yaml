@@ -1,0 +1,13 @@
+name: claim_workflow
+steps:
+  - name: ingest_media
+    tool: ApiHubToolset.uploadMedia
+  - name: detect_incident
+    prompt: prompts/accident_prompt.txt
+  - name: route_to_subflow
+    switch:
+      vehicle: vehicle_subflow
+      health: health_subflow
+      fire: fire_subflow
+  - name: finalize
+    prompt: prompts/claim_status_prompt.txt

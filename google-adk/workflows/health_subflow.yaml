@@ -1,0 +1,9 @@
+name: health_subflow
+steps:
+  - name: ocr_forms
+    tool: DocumentAI.extractStructuredData
+  - name: pre_auth
+    tool: sendToClaimAPI
+  - name: notification
+    tool: notifyFCM
+

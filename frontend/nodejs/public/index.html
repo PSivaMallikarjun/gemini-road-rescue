@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gemini Road Rescue - NodeJS UI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <h1>Gemini Road Rescue</h1>
+  <label for="fileInput">Select a file to upload:</label>
+  <input type="file" id="fileInput" title="Select a file to upload" />
+  <button onclick="upload()">Upload</button>
+  <div id="log"></div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script>
+    const socket = io();
+    function upload() {
+      // stub: send GCS URI instead of actual file
+      socket.emit('upload_media', { gcsUri: 'gs://bucket/sample.jpg', metadata: {} });
+    }
+    socket.on('upload_response', data => {
+      document.getElementById('log').innerText = JSON.stringify(data);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+name: fire_subflow
+steps:
+  - name: damage_report
+    tool: DocumentAI.extractStructuredData
+  - name: policy_match
+    tool: fetchPolicy
+  - name: notification
+    tool: notifyFCM

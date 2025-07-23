@@ -1,0 +1,14 @@
+[
+  {
+    "claim_id": "CLAIM123",
+    "type": "vehicle",
+    "gcs_uri": "gs://your-bucket/uploads/sample1.jpg",
+    "metadata": {"user_id": "USER1", "timestamp": "2025-07-23T10:00:00Z"}
+  },
+  {
+    "claim_id": "CLAIM456",
+    "type": "health",
+    "gcs_uri": "gs://your-bucket/uploads/report1.pdf",
+    "metadata": {"user_id": "USER2", "timestamp": "2025-07-23T11:30:00Z"}
+  }
+]
